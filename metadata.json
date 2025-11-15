@@ -1,0 +1,5 @@
+{
+  "name": "Ghost Story Narrator V.1",
+  "description": "An application that uses Gemini's Text-to-Speech capabilities to narrate a short, spooky story. Enter your text and hear it brought to life with a selected voice.",
+  "requestFramePermissions": []
+}
